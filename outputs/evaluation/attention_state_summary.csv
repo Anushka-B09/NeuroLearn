@@ -1,0 +1,4 @@
+attention_state,study_duration,response_time,quiz_accuracy,consecutive_wrong,inactivity_time,hint_usage,interaction_count,previous_performance
+Distracted,25.13,28.16,54.74,1.48,159.27,1.5,10.91,67.98
+Focused,35.09,11.9,82.26,0.7,35.38,1.02,23.95,77.85
+Struggling,42.66,23.53,38.6,3.0,64.34,3.93,18.91,52.02
