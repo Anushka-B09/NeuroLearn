@@ -232,6 +232,3 @@ print(data.describe())
 print("\nDataset saved at:")
 print(output_path)
 
-print("\n" + "=" * 55)
-print("             STEP 2 COMPLETED")
-print("=" * 55)

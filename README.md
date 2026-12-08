@@ -300,7 +300,7 @@ NeuroLearn/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://https://github.com/Anushka-B09/NeuroLearn
+git clone https://github.com/Anushka-B09/NeuroLearn
 cd NeuroLearn
 ```
 
@@ -373,11 +373,11 @@ The current prototype establishes a technical foundation for further research in
 
 ## Author
 
-**[Anushka Bhargav]**
+**Anushka Bhargav**
 
 Artificial Intelligence | Machine Learning | Data Science
 
-GitHub: [https://https://github.com/Anushka-B09/NeuroLearn](https://github.com/Anushka-B09)
+GitHub: [https://github.com/Anushka-B09/NeuroLearn](https://github.com/Anushka-B09)
 
 ---
 
