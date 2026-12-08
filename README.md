@@ -373,11 +373,11 @@ The current prototype establishes a technical foundation for further research in
 
 ## Author
 
-**[Your Name]**
+**[Anushka Bhargav]**
 
 Artificial Intelligence | Machine Learning | Data Science
 
-GitHub: [https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+GitHub: [https://https://github.com/Anushka-B09/NeuroLearn](https://github.com/Anushka-B09)
 
 ---
 
